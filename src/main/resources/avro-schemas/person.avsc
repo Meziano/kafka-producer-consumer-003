@@ -1,0 +1,10 @@
+{
+  "type": "record",
+  "namespace": "de.meziane.kafka.model",
+  "name": "Person",
+  "fields": [
+    { "name": "name", "type": "string" },
+    { "name": "address", "type": "string" },
+    { "name": "age", "type": "int" }
+  ]
+}
